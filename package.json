@@ -1,0 +1,11 @@
+{
+  "name": "papis-cup-kicker-v4",
+  "version": "5.2.0",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
